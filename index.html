@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Основы Python — подробное руководство</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #4b6584;
+            color: white;
+            padding: 1.5rem 2rem;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav a {
+            color: white;
+            margin-right: 1.5rem;
+            text-decoration: none;
+        }
+        main {
+            padding: 2rem;
+            max-width: 960px;
+            margin: 2rem auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        section {
+            margin-bottom: 2.5rem;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        ul, ol {
+            padding-left: 20px;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 1rem;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        code {
+            font-family: 'Courier New', Courier, monospace;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem 2rem;
+            background-color: #4b6584;
+            color: white;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Основы Python — подробное руководство</h1>
+    <nav>
+        <a href="#about">О Python</a>
+        <a href="#features">Преимущества</a>
+        <a href="#history">История</a>
+        <a href="#syntax">Синтаксис</a>
+        <a href="#example">Пример кода</a>
+        <a href="#web">Python и веб-разработка</a>
+    </nav>
+</header>
+
+<main>
+    <section id="about">
+        <h2>Что такое Python?</h2>
+        <p>Python — это высокоуровневый язык программирования общего назначения, который отличается простотой и читаемостью кода. Он используется для веб-разработки, анализа данных, искусственного интеллекта, автоматизации задач, научных вычислений и многого другого. Python поддерживает несколько парадигм программирования, включая объектно-ориентированное, процедурное и функциональное программирование.</p>
+    </section>
+
+    <section id="features">
+        <h2>Преимущества Python</h2>
+        <ul>
+            <li><strong>Простой синтаксис:</strong> код на Python легко читать и писать, что делает его идеальным для новичков.</li>
+            <li><strong>Большое сообщество:</strong> множество библиотек, фреймворков и учебных материалов.</li>
+            <li><strong>Кроссплатформенность:</strong> работает на Windows, macOS, Linux и других системах.</li>
+            <li><strong>Множество библиотек:</strong> для веб-разработки (Django, Flask), анализа данных (Pandas, NumPy), машинного обучения (TensorFlow, PyTorch) и др.</li>
+            <li><strong>Интеграция:</strong> легко интегрируется с другими языками и технологиями.</li>
+        </ul>
+    </section>
+
+    <section id="history">
+        <h2>История Python</h2>
+        <p>Python был создан Гвидо ван Россумом в конце 1980-х годов. Первая версия вышла в 1991 году. Название языка связано не со змеёй, а с британским комедийным шоу «Летающий цирк Монти Пайтона». С тех пор язык активно развивается и стал одним из самых популярных в мире.</p>
+    </section>
+
+    <section id="syntax">
+        <h2>Основы синтаксиса Python</h2>
+        <ul>
+            <li><strong>Отступы:</strong> вместо фигурных скобок используются отступы для выделения блоков кода.</li>
+            <li><strong>Переменные:</strong> не требуют объявления типа, тип определяется автоматически.</li>
+            <li><strong>Комментарии:</strong> начинаются с символа #.</li>
+            <li><strong>Функции:</strong> определяются с помощью ключевого слова def.</li>
+        </ul>
+    </section>
+
+    <section id="example">
+        <h2>Пример простого кода на Python</h2>
+        <pre><code>
+# Простая программа на Python
+def приветствие(имя):
+    return f"Привет, {имя}!"
+
+print(приветствие("Мир"))
+
+# Работа со списком
+числа = [1, 2, 3, 4, 5]
+квадраты = [x**2 for x in числа]
+print(квадраты)
+
+# Условный оператор
+возраст = 18
+if возраст >= 18:
+    print("Вы совершеннолетний")
+else:
+    print("Вы несовершеннолетний")
+        </code></pre>
+    </section>
+
+    <section id="web">
+        <h2>Python и веб-разработка</h2>
+        <p>Python широко используется для создания сайтов и веб-приложений. Для этого применяются фреймворки:</p>
+        <ul>
+            <li><strong>Django:</strong> мощный фреймворк с множеством готовых решений (админка, аутентификация, ORM).</li>
+            <li><strong>Flask:</strong> минималистичный и гибкий фреймворк для небольших и средних проектов.</li>
+            <li><strong>FastAPI:</strong> современный фреймворк для создания быстрых API.</li>
+        </ul>
+        <p>Для создания пользовательского интерфейса используются HTML и CSS. Python может генерировать HTML-код с помощью шаблонизаторов (например, Jinja2).</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Основы Python. Все права защищены.</p>
+</footer>
+
+</body>
+</html>
